@@ -14,8 +14,8 @@
         // storage blocked: follow the device
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-Bv_UAe_P.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCTxIaiX.css">
+    <script type="module" crossorigin src="./assets/index-CRLCaEUM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D7se20A_.css">
   </head>
   <body>
     <header>
@@ -46,6 +46,7 @@
           <div class="cardfoot" id="planFooter">
             <span id="walkTotal"></span>
             <span class="foot-actions">
+              <button type="button" class="link friend-link" id="friendButton">Eat with a friend</button>
               <button type="button" class="link copy-day" id="copyDay">Copy my day</button>
               <a class="link" id="dayRoute" href="#" target="_blank" rel="noopener">Whole day walking route ↗</a>
             </span>
@@ -95,6 +96,15 @@
         <button class="x" data-close aria-label="Close">&times;</button>
       </div>
       <div class="dbody" data-finals-body></div>
+      <div class="dfoot"><button type="button" class="primary" data-close>Done</button></div>
+    </dialog>
+
+    <dialog id="friendDialog" class="friend-dialog" aria-labelledby="friendTitle">
+      <div class="dhead">
+        <h2 id="friendTitle">Eat with a friend</h2>
+        <button class="x" data-close aria-label="Close">&times;</button>
+      </div>
+      <div class="dbody" data-friend-body></div>
       <div class="dfoot"><button type="button" class="primary" data-close>Done</button></div>
     </dialog>
 

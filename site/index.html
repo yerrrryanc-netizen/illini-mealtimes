@@ -24,8 +24,8 @@
         // storage blocked: follow the device
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-Bgstoa7X.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dg3iUcan.css">
+    <script type="module" crossorigin src="./assets/index-C9aOJ2G9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-FOUHrOiu.css">
   </head>
   <body>
     <header>
@@ -52,6 +52,7 @@
 
       <div class="cols">
         <section class="card" aria-label="Day plan">
+          <p class="semester-notice" id="semesterNotice" role="status" hidden><span></span> <button type="button" class="text-button">OK</button></p>
           <section class="starred-week" id="starredWeek" aria-label="Your starred dishes this week" hidden></section>
           <div class="plan" id="plan"></div>
           <div class="cardfoot" id="planFooter">
@@ -133,6 +134,8 @@
       <div class="dbody">
         <div id="pane-schedule">
           <div id="scheduleWeek">
+            <div class="semester-switch" id="semesterSwitch" role="group" aria-label="Which semester's classes" hidden></div>
+            <p class="semester-hint" id="semesterHint" hidden></p>
             <div class="cal-toolbar">
               <p class="hint">Drag over empty time to add a class. Drag a class to move it, or its bottom edge to change when it ends (on a phone, press and hold first). Tap a class to edit it.</p>
               <button class="add" id="addCommitment">+ Add</button>

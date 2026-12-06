@@ -14,8 +14,8 @@
         // storage blocked: follow the device
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-MgqMIJuN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BZwB6OQ-.css">
+    <script type="module" crossorigin src="./assets/index-WXBd-2Gh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-XwLPBXK4.css">
   </head>
   <body>
     <header>
@@ -36,6 +36,8 @@
           <button class="icon" id="accountButton">Sign in with Google</button>
         </div>
         <button class="icon" id="setupButton">Setup</button>
+        <button class="finals-button" id="finalsButton" aria-pressed="false" hidden>Finals week</button>
+        <button class="finals-button setup" id="finalsSetupButton" hidden>Finals setup</button>
       </div>
 
       <div class="cols">
@@ -87,6 +89,15 @@
 
     <dialog id="welcomeTour" class="tour" aria-labelledby="tourTitle"></dialog>
 
+    <dialog id="finalsDialog" class="finals-dialog" aria-labelledby="finalsTitle">
+      <div class="dhead">
+        <h2 id="finalsTitle">Finals setup</h2>
+        <button class="x" data-close aria-label="Close">&times;</button>
+      </div>
+      <div class="dbody" data-finals-body></div>
+      <div class="dfoot"><button type="button" class="primary" data-close>Done</button></div>
+    </dialog>
+
     <dialog id="setupDialog" aria-label="Setup">
       <div class="dhead">
         <div class="tabs">
@@ -110,6 +121,7 @@
               <strong>Import a calendar file (.ics)</strong>
               <span>Drop it here, or click to choose one. Works with Apple Calendar, Outlook, Google Calendar and your UIUC class schedule.</span>
             </label>
+            <section class="finals-panel" id="finalsPanel" hidden></section>
             <p class="saved" id="scheduleStatus" role="status" aria-live="polite"></p>
             <div class="cal" id="calendar"></div>
           </div>

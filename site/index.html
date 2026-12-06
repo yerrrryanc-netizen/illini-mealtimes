@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Illini Mealtimes</title>
+    <!-- Add to Home Screen (Ryan, Dec 5): opens full-screen with its own icon. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mealtimes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#fbf9f5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15181d" media="(prefers-color-scheme: dark)" />
     <script>
       // Light or dark as chosen in Setup → Preferences, applied before the page is first drawn so it doesn't
       // flash in the device's mode first. theme.ts does the rest; the key is its THEME_KEY.
@@ -14,7 +24,7 @@
         // storage blocked: follow the device
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-CRLCaEUM.js"></script>
+    <script type="module" crossorigin src="./assets/index-cIlO4g_L.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-D7se20A_.css">
   </head>
   <body>
@@ -49,6 +59,7 @@
               <button type="button" class="link friend-link" id="friendButton">Eat with a friend</button>
               <button type="button" class="link copy-day" id="copyDay">Copy my day</button>
               <a class="link" id="dayRoute" href="#" target="_blank" rel="noopener">Whole day walking route ↗</a>
+              <button type="button" class="link" id="calendarButton">Add meals to my calendar</button>
             </span>
           </div>
         </section>
